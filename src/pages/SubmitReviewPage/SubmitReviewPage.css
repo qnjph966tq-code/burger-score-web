@@ -1,0 +1,154 @@
+.submit-review-page {
+  min-height: calc(100vh - 200px);
+  padding: 2rem 1rem;
+}
+
+.submit-review-page__container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.submit-review-page__header {
+  margin-bottom: 2rem;
+}
+
+.submit-review-page__header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2rem;
+  color: #2c3e50;
+}
+
+.submit-review-page__subtitle {
+  margin: 0;
+  color: #4a5568;
+}
+
+.submit-review-page__form {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.submit-review-page__field {
+  margin-bottom: 1.5rem;
+}
+
+.submit-review-page__label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.submit-review-page__required {
+  color: #e74c3c;
+}
+
+.submit-review-page__select,
+.submit-review-page__textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #bdc3c7;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+.submit-review-page__select:focus,
+.submit-review-page__textarea:focus {
+  outline: 3px solid #3498db;
+  outline-offset: 2px;
+  border-color: #3498db;
+}
+
+.submit-review-page__select--error,
+.submit-review-page__textarea--error {
+  border-color: #e74c3c;
+}
+
+.submit-review-page__hint {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  color: #4a5568;
+}
+
+.submit-review-page__field-error {
+  display: block;
+  margin-top: 0.5rem;
+  color: #e74c3c;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.submit-review-page__actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.submit-review-page__submit,
+.submit-review-page__cancel {
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+
+.submit-review-page__submit {
+  background-color: #27ae60;
+  color: white;
+  flex: 1;
+  min-width: 150px;
+}
+
+.submit-review-page__submit:hover:not(:disabled),
+.submit-review-page__submit:focus:not(:disabled) {
+  background-color: #229954;
+  outline: 2px solid #27ae60;
+  outline-offset: 2px;
+}
+
+.submit-review-page__submit:disabled {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.submit-review-page__cancel {
+  background-color: #ecf0f1;
+  color: #2c3e50;
+}
+
+.submit-review-page__cancel:hover:not(:disabled),
+.submit-review-page__cancel:focus:not(:disabled) {
+  background-color: #bdc3c7;
+  outline: 2px solid #2c3e50;
+  outline-offset: 2px;
+}
+
+.submit-review-page__cancel:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .submit-review-page__form {
+    padding: 1.5rem;
+  }
+
+  .submit-review-page__actions {
+    flex-direction: column;
+  }
+
+  .submit-review-page__submit,
+  .submit-review-page__cancel {
+    width: 100%;
+  }
+}

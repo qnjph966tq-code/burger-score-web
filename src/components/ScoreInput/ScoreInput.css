@@ -1,0 +1,65 @@
+.score-input {
+  margin-bottom: 1.5rem;
+}
+
+.score-input__label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.score-input__required {
+  color: #e74c3c;
+}
+
+.score-input__container {
+  display: flex;
+  flex-direction: column;
+}
+
+.score-input__buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.score-input__button {
+  min-width: 3rem;
+  height: 3rem;
+  border: 2px solid #3498db;
+  background-color: white;
+  color: #3498db;
+  font-size: 1.25rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.score-input__button:hover {
+  opacity: 0.8;
+  transform: translateY(-2px);
+  filter: brightness(0.95);
+}
+
+.score-input__button:focus {
+  outline: 3px solid #3498db;
+  outline-offset: 2px;
+}
+
+.score-input__button--selected {
+  color: #2c3e50;
+  border-color: #2c3e50;
+  border-width: 3px;
+  font-weight: 700;
+}
+
+.score-input__button--selected:hover {
+  opacity: 0.9;
+  filter: brightness(0.9);
+}
+
+.score-input__button:active {
+  transform: translateY(0);
+}

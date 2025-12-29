@@ -1,0 +1,87 @@
+.image-upload {
+  margin-bottom: 1.5rem;
+}
+
+.image-upload__label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.image-upload__container {
+  position: relative;
+  border: 2px dashed #bdc3c7;
+  border-radius: 4px;
+  padding: 1rem;
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f9fa;
+}
+
+.image-upload__input {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.image-upload__input:focus {
+  outline: 3px solid #3498db;
+  outline-offset: 2px;
+}
+
+.image-upload__preview-container {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+  max-height: 300px;
+}
+
+.image-upload__preview {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  object-fit: contain;
+}
+
+.image-upload__remove {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  transition: background-color 0.2s;
+}
+
+.image-upload__remove:hover,
+.image-upload__remove:focus {
+  background-color: #c0392b;
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+
+.image-upload__placeholder {
+  color: #4a5568;
+  font-style: italic;
+}
+
+.image-upload__hint {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: #4a5568;
+}

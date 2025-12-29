@@ -1,0 +1,4 @@
+# This directory will contain the MSW service worker file
+# Run: npx msw init public/ --save
+# after npm install to generate mockServiceWorker.js
+

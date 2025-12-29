@@ -1,0 +1,43 @@
+.restaurants-page {
+  min-height: calc(100vh - 200px);
+  padding: 2rem 1rem;
+}
+
+.restaurants-page__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.restaurants-page__header {
+  margin-bottom: 2rem;
+}
+
+.restaurants-page__header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2rem;
+  color: #2c3e50;
+}
+
+.restaurants-page__geo-note {
+  margin: 0;
+  color: #4a5568;
+  font-size: 0.875rem;
+}
+
+.restaurants-page__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.restaurants-page__empty {
+  text-align: center;
+  padding: 3rem;
+  color: #4a5568;
+}
+
+@media (max-width: 768px) {
+  .restaurants-page__list {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,206 @@
+.restaurant-details-page {
+  min-height: calc(100vh - 200px);
+  padding: 2rem 1rem;
+}
+
+.restaurant-details-page__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.restaurant-details-page__back-link {
+  display: inline-block;
+  margin-bottom: 2rem;
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.restaurant-details-page__back-link:hover,
+.restaurant-details-page__back-link:focus {
+  color: #2980b9;
+  text-decoration: underline;
+  outline: 2px solid #3498db;
+  outline-offset: 2px;
+}
+
+.restaurant-details {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.restaurant-details__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  gap: 1rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+.restaurant-details__name {
+  margin: 0;
+  font-size: 2rem;
+  color: #2c3e50;
+  flex: 1;
+}
+
+.restaurant-details__info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.restaurant-details__section-title {
+  margin: 0 0 1rem 0;
+  font-size: 1.25rem;
+  color: #2c3e50;
+}
+
+.restaurant-details__contact {
+  /* Styles handled by child elements */
+}
+
+.restaurant-details__address {
+  font-style: normal;
+  color: #374151;
+  line-height: 1.8;
+}
+
+.restaurant-details__phone,
+.restaurant-details__website {
+  margin: 0.75rem 0;
+}
+
+.restaurant-details__phone a,
+.restaurant-details__website a {
+  color: #3498db;
+  text-decoration: none;
+}
+
+.restaurant-details__phone a:hover,
+.restaurant-details__phone a:focus,
+.restaurant-details__website a:hover,
+.restaurant-details__website a:focus {
+  text-decoration: underline;
+  outline: 2px solid #3498db;
+  outline-offset: 2px;
+}
+
+.restaurant-details__hours {
+  /* Styles handled by child elements */
+}
+
+.restaurant-details__hours-list {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.restaurant-details__hours-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.restaurant-details__hours-item:last-child {
+  border-bottom: none;
+}
+
+.restaurant-details__hours-item dt {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.restaurant-details__hours-item dd {
+  margin: 0;
+  color: #374151;
+}
+
+.restaurant-details__reviews {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 2px solid #ecf0f1;
+}
+
+.restaurant-details__reviews-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.restaurant-details__submit-review-link {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #3498db;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+  white-space: nowrap;
+}
+
+.restaurant-details__submit-review-link:hover,
+.restaurant-details__submit-review-link:focus {
+  background-color: #2980b9;
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+
+.restaurant-details__no-reviews {
+  text-align: center;
+  padding: 3rem;
+  color: #4a5568;
+}
+
+.restaurant-details__no-reviews p {
+  margin: 0 0 1.5rem 0;
+}
+
+.restaurant-details__reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .restaurant-details {
+    padding: 1.5rem;
+  }
+
+  .restaurant-details__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .restaurant-details__name {
+    font-size: 1.5rem;
+  }
+
+  .restaurant-details__info {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .restaurant-details__reviews-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .restaurant-details__submit-review-link {
+    width: 100%;
+    text-align: center;
+  }
+}
